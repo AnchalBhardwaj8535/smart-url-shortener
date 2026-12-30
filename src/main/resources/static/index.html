@@ -1,0 +1,223 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart URL Shortener</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-icon">S</span>
+            <span>SmartURL</span>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#history">History</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="badge">
+                ✦ Simple. Smart. Short.
+            </div>
+
+            <h1>
+                Make Your Links<br>
+                <span>Short & Smart.</span>
+            </h1>
+
+            <p class="subtitle">
+                Transform long URLs into short, shareable links
+                in seconds. Simple, fast and reliable.
+            </p>
+
+            <div class="shortener-card">
+
+                <label for="originalUrl">Paste your long URL here</label>
+
+                <div class="input-group">
+                    <input
+                        type="url"
+                        id="originalUrl"
+                        placeholder="https://example.com/your-long-url"
+                    >
+
+                    <button id="shortenBtn" onclick="shortenUrl()">
+                        Shorten URL
+                    </button>
+                </div>
+
+                <!-- Custom Alias Input -->
+                <div class="custom-url-input">
+
+                    <label for="customCode">
+                        Custom Alias <span>(Optional)</span>
+                    </label>
+
+                    <div class="custom-url-field">
+                        <span>localhost:8080/</span>
+
+                        <input
+                            type="text"
+                            id="customCode"
+                            placeholder="mywebsite"
+                            maxlength="20"
+                        >
+                    </div>
+
+                    <small>
+                        3–20 characters. Letters, numbers,
+                        hyphens and underscores only.
+                    </small>
+
+                </div>
+
+                <p id="errorMessage" class="error-message"></p>
+
+                <div id="resultBox" class="result-box hidden">
+
+                    <p>Your shortened URL is ready!</p>
+
+                    <div class="result-content">
+                        <input
+                            type="text"
+                            id="shortUrl"
+                            readonly
+                        >
+
+                        <button id="copyBtn" onclick="copyUrl()">
+                            Copy
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="features">
+
+                <div class="feature">
+                    <span>⚡</span>
+                    <p>Quick & Easy</p>
+                </div>
+
+                <div class="feature">
+                    <span>🔗</span>
+                    <p>Easy Sharing</p>
+                </div>
+
+                <div class="feature">
+                    <span>🔒</span>
+                    <p>Reliable Links</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Dashboard Statistics -->
+        <section class="stats-section" id="dashboard">
+
+            <div class="stats-header">
+                <h2>Your Dashboard</h2>
+                <p>Track your link performance at a glance.</p>
+            </div>
+
+            <div class="stats-container">
+
+                <div class="stat-card">
+                    <div class="stat-icon">🔗</div>
+                    <div>
+                        <p>Total URLs</p>
+                        <h3 id="totalUrls">0</h3>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">👆</div>
+                    <div>
+                        <p>Total Clicks</p>
+                        <h3 id="totalClicks">0</h3>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">🏆</div>
+                    <div>
+                        <p>Most Clicked URL</p>
+                        <h3 id="mostClickedCount">0 clicks</h3>
+                        <small id="mostClickedUrl">No links yet</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- URL History -->
+        <section class="history-section" id="history">
+
+            <div class="history-header">
+                <h2>Your Recent Links</h2>
+
+                <button onclick="loadHistory()" class="refresh-btn">
+                    Refresh History
+                </button>
+            </div>
+
+            <div class="history-table-wrapper">
+
+                <table class="history-table">
+
+                    <thead>
+                        <tr>
+                            <th>Original URL</th>
+                            <th>Short URL</th>
+                            <th>Clicks</th>
+                            <th>Created At</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="historyBody">
+                        <tr>
+                            <td colspan="4">Loading history...</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- About -->
+        <section class="about" id="about">
+            <h2>About SmartURL</h2>
+
+            <p>
+                SmartURL helps you convert lengthy web addresses
+                into compact links that are easy to share and manage.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 SmartURL. Built with Java & Spring Boot.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
