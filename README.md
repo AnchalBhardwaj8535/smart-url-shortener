@@ -14,7 +14,11 @@ Smart URL Shortener allows users to convert long URLs into short, shareable link
 
 ### Dashboard
 
-![Smart URL Shortener Dashboard](screenshots/dashboard.png)
+![Smart URL Shortener Dashboard](screenshots/dashboard.png)git add README.md screenshots/dashboard.png
+
+### URL History
+
+![Smart URL Shortener URL History](screenshots/history.png)
 
 ## Features
 
