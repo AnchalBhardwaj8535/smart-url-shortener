@@ -6,6 +6,12 @@ A full-stack URL Shortener application built using Java, Spring Boot, MySQL, HTM
 
 Smart URL Shortener allows users to convert long URLs into short, shareable links. It also provides custom aliases, click tracking, URL history, and dashboard statistics.
 
+## Application Preview
+
+### Homepage
+
+![Smart URL Shortener Homepage](screenshots/homepage.png)
+
 ## Features
 
 - Generate unique short URLs.
